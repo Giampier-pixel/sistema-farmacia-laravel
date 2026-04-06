@@ -1,0 +1,3 @@
+# Laravel Scheduler — add this to the server's crontab (crontab -e as www-data)
+# Runs every minute; Laravel handles the actual schedule defined in routes/console.php
+* * * * * cd /var/www/sistema-farmacia && php8.2 artisan schedule:run >> /dev/null 2>&1
